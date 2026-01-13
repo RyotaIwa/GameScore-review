@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GameScore | Game Reviews</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<header>
+  <nav>
+    <div class="logo">GameScore</div>
+    <ul>
+      <li><a href="#home">Home</a></li>
+      <li><a href="#best-games">Best Games</a></li>
+      <li><a href="#pricing">Pricing</a></li>
+      <li><a href="#features">Features</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </nav>
+</header>
+
+<!-- HERO SECTION -->
+<section class="hero" id="home">
+  <h1>Honest Game Reviews for Real Gamers</h1>
+  <p>Discover the best games of 2025 with unbiased reviews and expert ratings.</p>
+  <a href="#best-games" class="btn">View Top Games</a>
+</section>
+
+<!-- BEST GAMES SECTION -->
+<section id="best-games">
+  <h2>Best Games of 2025</h2>
+  <p class="section-subtitle">Top-rated and most anticipated games this year.</p>
+
+  <div class="games-grid">
+    <div class="game-card">
+      <img src="EXP33.jpg" alt="Expedition 33">
+      <h3>Expedition 33</h3>
+      <p>Epic RPG adventure with cinematic storytelling and strategic combat.</p>
+      <button class="review-btn"
+        onclick="showReview('Expedition 33','9.6/10','An unforgettable RPG experience with deep lore, stunning visuals, and challenging gameplay.')">
+        Read Review
+      </button>
+    </div>
+
+    <div class="game-card">
+      <img src="Silent-Hill-F.png" alt="Silent Hill F">
+      <h3>Silent Hill F</h3>
+      <p>A terrifying psychological horror that redefines the Silent Hill series.</p>
+      <button class="review-btn"
+        onclick="showReview('Silent Hill F','9.4/10','A chilling horror masterpiece with disturbing atmosphere and emotional storytelling.')">
+        Read Review
+      </button>
+    </div>
+  </div>
+</section>
+
+<!-- PRICING SECTION -->
+<section id="pricing" class="boxed">
+  <h2>Choose Your GameScore Plan</h2>
+  <p class="section-subtitle">
+    Whether you're a casual player or a hardcore gamer, pick the plan that fits your playstyle.
+  </p>
+
+  <div class="pricing">
+    <div class="price-card">
+      <h3>Starter</h3>
+      <p class="price">$0 / month</p>
+      <p>Perfect for casual gamers who want quick opinions before buying a game.</p>
+      <ul class="price-features">
+        <li>✔ Access to standard game reviews</li>
+        <li>✔ Overall ratings & scores</li>
+        <li>✔ Community feedback</li>
+        <li>✖ Detailed gameplay breakdowns</li>
+        <li>✖ Early or exclusive content</li>
+      </ul>
+      <button class="price-btn">Start Free</button>
+    </div>
+
+    <div class="price-card popular">
+      <span class="badge">Best Value</span>
+      <h3>Pro Gamer</h3>
+      <p class="price">$5 / month</p>
+      <p>Designed for serious gamers who want deeper analysis and smarter buying decisions.</p>
+      <ul class="price-features">
+        <li>✔ Everything in Starter</li>
+        <li>✔ In-depth gameplay analysis</li>
+        <li>✔ Performance & optimization reviews</li>
+        <li>✔ Story, mechanics & replay value scores</li>
+        <li>✖ Insider previews & early access</li>
+      </ul>
+      <button class="price-btn">Go Pro</button>
+    </div>
+
+    <div class="price-card elite">
+      <h3>Elite Insider</h3>
+      <p class="price">$10 / month</p>
+      <p>Built for hardcore fans who want early access, exclusive insights, and industry-level coverage.</p>
+      <ul class="price-features">
+        <li>✔ Everything in Pro Gamer</li>
+        <li>✔ Early access to reviews</li>
+        <li>✔ Exclusive previews & insider reports</li>
+        <li>✔ Upcoming release analysis</li>
+        <li>✔ Priority content & features</li>
+      </ul>
+      <button class="price-btn">Join Elite</button>
+    </div>
+  </div>
+</section>
+
+<!-- FEATURES SECTION (HORIZONTAL ROW) -->
+<section id="features">
+  <h2>Why Choose GameScore?</h2>
+  <div class="features row">
+
+    <div class="feature-card">
+      <h3>Unbiased Reviews</h3>
+      <p>Honest opinions with no paid promotions.</p>
+      <p class="stars">★★★★★</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Detailed Ratings</h3>
+      <p>Scores for gameplay, story, graphics, and performance.</p>
+      <p class="stars">★★★★☆</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Latest Releases</h3>
+      <p>Always updated with the newest games.</p>
+      <p class="stars">★★★★★</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Community Feedback</h3>
+      <p>See what real gamers think before buying a game.</p>
+      <p class="stars">★★★★☆</p>
+    </div>
+
+    <div class="feature-card">
+      <h3>Expert Insights</h3>
+      <p>In-depth analysis from professional gamers and reviewers.</p>
+      <p class="stars">★★★★★</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- TESTIMONIALS SECTION -->
+<section>
+  <h2>What Gamers Say</h2>
+  <div class="testimonials">
+
+    <div class="testimonial">
+      <p>"Saved me from bad purchases!" – Alex</p>
+      <p class="stars">★★★★★</p>
+    </div>
+
+    <div class="testimonial">
+      <p>"Clean design and honest reviews." – Jamie</p>
+      <p class="stars">★★★★☆</p>
+    </div>
+
+    <div class="testimonial">
+      <p>"My favorite review site." – Chris</p>
+      <p class="stars">★★★★★</p>
+    </div>
+
+    <div class="testimonial">
+      <p>"Great for discovering hidden gems." – Taylor</p>
+      <p class="stars">★★★★☆</p>
+    </div>
+
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer id="contact">
+  <p>Contact: gamescore@email.com | 0912-345-6789</p>
+  <p>
+    <a href="#">Facebook</a> |
+    <a href="#">Twitter</a> |
+    <a href="#">Instagram</a>
+  </p>
+  <p>&copy; 2026 GameScore</p>
+</footer>
+
+<script>
+  function showReview(title, rating, review) {
+    alert(
+      title + "\n\n" +
+      "Rating: " + rating + "\n\n" +
+      review
+    );
+  }
+</script>
+
+</body>
+</html>
